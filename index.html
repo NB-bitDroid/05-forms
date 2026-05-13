@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>forms</title>
+  </head>
+  <body>
+    <h1>forms are one of the most important parts of any webpage</h1>
+    <p>a form is a setion of a webpage that collects user input</p>
+    <p>
+      the &quot;action&quot; attribute of the form tag says where the data
+      should be sent
+    </p>
+    <p>
+      the &quot;method&quot; attribute of the form tag is used to indicated how
+      the data is sent (GET and POST are most common, but theres is also PUT and
+      DELETE).
+    </p>
+    <ul>
+      <li>GET: sends values through the url - not secure</li>
+    </ul>
+    <li>retreiving data</li>
+    <li>never change the state of something on a server</li>
+    <ul>
+      <li>POST: sends data to create a new resource</li>
+      <li>does not send data in the url. sends as seperate payload</li>
+    </ul>
+    <ul>
+      <li>PUT: replaces entire record</li>
+      <li>PATCH: updates a part of a record</li>
+      <li>DELETE: deleted a resource</li>
+    </ul>
+    <div>
+      <form action="somefile.php" method="get">
+        <div>
+          <label for="username">username </label>
+          <input type="text" id="username" required />
+        </div>
+        <div>
+          <label for="birthday">birthday: </label>
+          <input type="date" id="birthday" />
+        </div>
+        <div>
+          <label for="password">password:</label>
+          <input
+            type="password"
+            id="password"
+            required
+            minlength="8"
+            maxlength="20"
+          />
+        </div>
+        <div>
+          <label for="email">email:</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="mrklins@mymomsbeendoxed.com"
+          />
+        </div>
+        <div>
+          <label for="phone number"
+            >phone # (uses regular expression REGEX for pattern
+            matching):</label
+          >
+          <input
+            type="tel"
+            id="phone"
+            placeholder="814-746-2817"
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+          />
+        </div>
+        <div>
+          <label for="height">height in inches: </label>
+          <input type="number" id="height" min="0" max="99" value="48" />
+        </div>
+        <div>
+          <p>(radio button) do you regret coming into work today?</p>
+          <label for="yes"> yes</label>
+          <input type="radio" id="yes" name="regret" value="yes" />
+          <label for="no"> no</label>
+          <input type="radio" id="no" name="regret" value="no" />
+          <label for="maybe"> maybe</label>
+          <input type="radio" id="maybe" name="regret" value="maybe" />
+        </div>
+        <div>
+          <input type="submit" value="submit" />
+          <input type="reset" value="reset" />
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
+ 
+ 
